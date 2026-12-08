@@ -13,7 +13,7 @@ ORCA is an agentic AI maritime decision-support platform designed for coastal fi
 
 ---
 
-## 🌟 Key Featuress
+## 🌟 Key Features
 
 * **🗺️ Interactive Maritime GIS Map:** Powered by MapLibre GL with Carto Voyager basemap switcher, displaying EEZ, Marine Protected Areas (MPAs), and International Maritime Boundary Lines (IMBL).
 * **🎣 Potential Fishing Zones (PFZ):** Geospatial telemetry showing optimal chlorophyll and Sea Surface Temperature (SST) zones.
