@@ -1,4 +1,4 @@
-# ORCA Marine Intelligencessss
+# ORCA Marine Intelligence
 
 Agentic marine intelligence platform delivering Potential Fishing Zone (PFZ) advisories and sea-safety warnings to Indian coastal fishermen via a multi-agent advisory pipeline (planner → fish_finder → sea/weather/danger → combiner) with a map and chat frontend. It also holds the golden-dataset evaluation vocabulary, freezing expected multilingual outputs so evals are deterministic offline.
 
